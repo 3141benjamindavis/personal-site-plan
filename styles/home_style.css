@@ -7,4 +7,52 @@ font-family:"Space Grotesk",sans-serif;
     border-radius: 50%;
     aspect-ratio: 1/1;
     object-fit: cover;
+    height:150px;
+}
+header{
+    color:#F7FAFF;
+    background-color:#172B50;
+    display:grid;
+    grid-template-columns:1fr 4fr 1fr 1fr 1fr;
+    grid-template-rows:1fr;
+    padding:15px;
+    gap:15px;
+    align-items: center;
+    text-align: center;
+    height:150px;
+
+}
+.website_name{
+    text-align: left;
+}
+.button:hover{
+    color:#668FB9;
+} 
+.welcome_section{
+    height:300px;
+    display:grid;
+    grid-template-columns: 3fr 2fr;
+    grid-template-rows: 1fr 2fr 1fr;
+}
+.image1{
+    grid-row: 1/3;
+    grid-column: 2/3;
+}
+
+
+
+
+
+
+
+
+footer{
+    color:#F7FAFF;
+    background-color:#172B50;
+    display:grid;
+    padding:15px;
+    gap:15px;
+    align-items: center;
+    text-align: center;
+    height:150px;
 }
